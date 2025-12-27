@@ -1,0 +1,15 @@
+.page-content, .entry-content, .entry-summary{
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.woocommerce-checkout .sidebar,
+.woocommerce-checkout aside {
+    display: none !important;
+}
+.woocommerce-checkout .page-title,
+.woocommerce-cart .page-title,
+.woocommerce-checkout h1,
+.woocommerce-cart h1 {
+  display: none;
+}
+
